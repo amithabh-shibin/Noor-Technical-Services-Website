@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://example.com/</loc></url>
+  <url><loc>https://example.com/about.html</loc></url>
+  <url><loc>https://example.com/services.html</loc></url>
+  <url><loc>https://example.com/gallery.html</loc></url>
+  <url><loc>https://example.com/contact.html</loc></url>
+  <url><loc>https://example.com/painting.html</loc></url>
+  <url><loc>https://example.com/floor-epoxy.html</loc></url>
+  <url><loc>https://example.com/ceiling-works.html</loc></url>
+  <url><loc>https://example.com/wall-finishing.html</loc></url>
+  <url><loc>https://example.com/plumbing.html</loc></url>
+  <url><loc>https://example.com/ac-works.html</loc></url>
+  <url><loc>https://example.com/landscaping.html</loc></url>
+  <url><loc>https://example.com/general-maintenance.html</loc></url>
+  <url><loc>https://example.com/electrical.html</loc></url>
+</urlset>
